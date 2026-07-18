@@ -15,6 +15,9 @@
 
 # next.js
 /.next/
+/.next-local/
+/.next-local-fallback/
+/.next-local-*/
 /out/
 
 # production
